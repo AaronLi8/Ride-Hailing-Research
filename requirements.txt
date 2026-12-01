@@ -1,0 +1,7 @@
+# Pinned loosely: any recent version of each should work.
+numpy>=1.24
+pandas>=2.0
+pyarrow>=12.0          # parquet; src/figures/minipq.py is a stdlib fallback
+scipy>=1.10            # L-BFGS-B and the normal CDF
+matplotlib>=3.7
+pillow>=9.0            # figure 5 reads the storm photograph

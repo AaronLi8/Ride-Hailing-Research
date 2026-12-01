@@ -1,0 +1,18 @@
+# Regenerable from public data -- see README
+data/raw/
+data/trips/
+out/
+*.parquet
+!results/*.parquet
+
+__pycache__/
+*.pyc
+.DS_Store
+
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
