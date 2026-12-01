@@ -142,6 +142,6 @@ Code in this repository is released under the MIT Licence (`LICENSE`).
 
 > A. Li, Y. Li and X. Kong. Predicting the Distribution, Not the Average:
 > Per-Trip Fare Forecasting for Dynamically Priced Ride-Hailing. ACM TRUST
-> 2027 Education Symposium, High School Students track.
+> 2027 Education Symposium, High School Students track (Submitted).
 
 Repository: <https://github.com/AaronLi8/Ride-Hailing-Research>
